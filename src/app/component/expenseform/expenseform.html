@@ -1,0 +1,9 @@
+<h2>Add Expense</h2>
+
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+    <input formControlName="title" placeholder="Title">
+    <input formControlName="amount" type="number" placeholder="Amount">
+    <input formControlName="date" type="date">
+    <button>Add</button>
+</form>
